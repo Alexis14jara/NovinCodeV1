@@ -1,0 +1,23 @@
+{
+  "name": "novincode",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "NovinCode — Client-side animated coding video generator for TikTok, Reels, Shorts, and YouTube.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.88.0",
+    "mediabunny": "^1.66.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "shiki": "^4.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.0"
+  }
+}

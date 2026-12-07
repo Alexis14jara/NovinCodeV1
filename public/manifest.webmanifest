@@ -1,0 +1,16 @@
+{
+  "name": "NovinCode",
+  "short_name": "NovinCode",
+  "description": "Generador profesional de vídeos de programación animados en el navegador.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0d0f",
+  "theme_color": "#d8c3a5",
+  "icons": [
+    {
+      "src": "./icons/novincode-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
